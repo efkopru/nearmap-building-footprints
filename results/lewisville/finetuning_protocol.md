@@ -106,7 +106,7 @@ The reviewer records the date, the squares completed and any unresolved cases. T
 
 ## Development evidence so far
 
-None of this is a test result. It comes from Old Town, the tuning area, with outlines read by Claude on image crops ([#43](https://github.com/efkopru/nearmap-building-footprints/issues/43)).
+None of this is a test result. It comes from Old Town, the tuning area, where the outlines were screened on image crops and remain candidates awaiting the reviewer's confirmation ([#43](https://github.com/efkopru/nearmap-building-footprints/issues/43)).
 
 - Training runs on the 6 GB laptop GPU with both backbones frozen.
 - Of 13 small roofs that are clearly visible and outlined, the published setting finds 2 (1 in the city-wide run, whose tile grid falls differently). The released model on 1024 px tiles with a cut-off of 0.5 for small outlines finds 9. Lower cut-offs and smaller tiles find no more.
