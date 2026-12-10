@@ -1,4 +1,4 @@
-"""Draw the diagram and charts used in the README and the Lewisville results page.
+"""Draw the diagram and charts used in DETAILS.md and the Lewisville results page.
 
 Needs only Python 3.12 or later. From the repository root:
 
