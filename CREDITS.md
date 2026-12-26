@@ -38,6 +38,6 @@ The licenses above cover this project's own work. These parts belong to others a
 | Material | Where it is used | Credit |
 | --- | --- | --- |
 | Aerial imagery of Lewisville, May 2026 | The eight screenshots in the [PDF report](results/lewisville/Lewisville_building_footprint_comparison.pdf) | Imagery: Nearmap, May 2026. It is licensed imagery: the license above does not cover it, so ask Nearmap before you reuse a screenshot |
-| Building inventory | The reference behind the agreement scores | City of Lewisville, Texas |
+| Building inventory | The reference behind the agreement scores | The city's public GIS; the [source record](results/lewisville/reference_provenance.json) has the address |
 | SAM 3, run through SamGeo | The SAM 3 outlines behind the scores; installed separately | Meta (SAM 3) and the SamGeo project, under their own licenses |
 | Building Footprint Extraction - USA model | The Esri outlines behind the scores; installed separately | Esri, under its own terms |

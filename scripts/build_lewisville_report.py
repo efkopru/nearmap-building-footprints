@@ -183,7 +183,7 @@ def build_html():
 
     pages.append(page('Methods, provenance and independent review', '''
     <dl><dt>Imagery</dt><dd>Nearmap mosaic, May 2026, 10.16 cm, 21.1 gigapixels, clipped to city limits. The GeoTIFF declared a local CRS in metres; EPSG:2276 in US survey feet was set through a VRT without resampling and checked against the city boundary.</dd>
-    <dt>Historical reference</dt><dd>City of Lewisville inventory: 38,924 source features, primarily dated 2015 or earlier, 33 undated. City-wide evaluation: 38,882 outlines. The reported alignment of about 0.4 m does not establish completeness or temporal accuracy.</dd>
+    <dt>Historical reference</dt><dd>City building inventory: 38,924 source features, primarily dated 2015 or earlier, 33 undated. City-wide evaluation: 38,882 outlines. The reported alignment of about 0.4 m does not establish completeness or temporal accuracy.</dd>
     <dt>Reviewed reference</dt><dd>May 2026 test labels: 640 total, 600 inside the AOI, 40 crossing excluded; 468 are at least 20 m². These are reviewed corrections of the inventory, retaining unchanged geometry and its attached-building splitting convention. No second reviewer or independent redraw is recorded.</dd>
     <dt>SAM 3</dt><dd>Text prompt through SamGeo 1.4.2 at a pinned commit. Tuning used 1024-2048 px tiles; city-wide inference used 1536 px with 192 px overlap, prompt "building", confidence threshold 0.7.</dd>
     <dt>Esri, city run</dt><dd>Building Footprint Extraction - USA (Mask R-CNN), ExtractFeaturesUsingAIModels defaults, including Esri post-processing. Published by the city.</dd>
