@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 AUTHOR = "Esad Kopru"
 REFERENCE = "Kopru, Esad (2026). Building Footprints from Aerial Imagery. https://github.com/efkopru/nearmap-building-footprints. Licensed CC BY 4.0."
-CODE = (".py", ".ps1", ".sh", ".yml")
+CODE = (".py", ".ps1", ".sh", ".yml", ".yaml")                      # JSON has no comments; CREDITS.md covers it
 PICTURES = (".png", ".jpg", ".jpeg", ".webp", ".svg")
 # Work by others, and files that cannot carry a line; the documents beside them do.
 EXCEPT = (
