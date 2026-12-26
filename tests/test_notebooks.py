@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """The walkthrough notebooks stay valid, parseable and free of machine-specific paths."""
 import ast
 import json

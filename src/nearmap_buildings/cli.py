@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Thin command dispatcher; optional ArcPy/CUDA are never needed for --help."""
 import argparse
 import importlib

@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-<rect x="0.5" y="0.5" width="879" height="199" rx="12" fill="#fcfcfb" stroke="#e1e0d9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="222" viewBox="0 0 880 222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<metadata>© 2026 Esad Kopru, CC BY 4.0, github.com/efkopru/nearmap-building-footprints. Reuse must credit Esad Kopru: https://github.com/efkopru/nearmap-building-footprints/blob/main/CREDITS.md</metadata>
+<rect x="0.5" y="0.5" width="879" height="221" rx="12" fill="#fcfcfb" stroke="#e1e0d9"/>
 <rect x="20" y="20" width="189" height="160" rx="10" fill="#f3f2ee"/>
 <rect x="38" y="40" width="48" height="40" rx="6" fill="none" stroke="#52514e" stroke-width="1"/>
 <rect x="45" y="47" width="14" height="11" rx="1" fill="#898781"/>
@@ -33,4 +34,5 @@
 <text x="689" y="116" font-size="16" font-weight="700" text-anchor="start" fill="#0b0b0b">Clean and score</text>
 <text x="689" y="140" font-size="13.5" font-weight="400" text-anchor="start" fill="#52514e">Same rules and same</text>
 <text x="689" y="159" font-size="13.5" font-weight="400" text-anchor="start" fill="#52514e">map for each method</text>
+<text x="32" y="204" font-size="12" font-weight="400" text-anchor="start" fill="#52514e">© 2026 Esad Kopru, CC BY 4.0, github.com/efkopru/nearmap-building-footprints</text>
 </svg>

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """The fine-tuning protocol's bookkeeping on small synthetic squares; no imagery or model runs."""
 import importlib.util
 import json

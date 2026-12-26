@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Check a reviewed reference layer against the inventory it was reviewed from.
 
 A person reviews the old outlines against the imagery: adds missing buildings,

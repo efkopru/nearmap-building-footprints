@@ -1,5 +1,7 @@
 # Methodology
 
+By [Esad Kopru](https://www.ekopru.com/). © 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): if you copy or use any part of this document, [credit it](../CREDITS.md).
+
 How to compare ways of extracting building outlines fairly, how the code enforces it, and what has been tested. The commands are in the [usage guide](USAGE.md).
 
 A model's confidence score, a vendor's benchmark or a passing synthetic test is not accuracy on your imagery. Only outlines scored against independent reference outlines are.

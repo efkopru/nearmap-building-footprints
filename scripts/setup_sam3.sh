@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 # Run inside Linux/WSL2 after installing a compatible NVIDIA driver and Python 3.12.
 # Model weights/access are separate; this script does not accept terms or fetch weights.
 set -euo pipefail

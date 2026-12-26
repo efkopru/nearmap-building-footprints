@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Build the two-page public portfolio PDF from committed aggregate CSVs.
 
 Run from any directory: python scripts/build_portfolio_summary.py
@@ -52,7 +54,7 @@ def build_pdf(destination):
     }
     canvas = Canvas(str(destination), pagesize=(612, 792), invariant=1)
     canvas.setTitle("Building footprints from aerial imagery: SAM 3 and Esri")
-    canvas.setAuthor("efkopru")
+    canvas.setAuthor("Esad Kopru")
     canvas.setSubject("Reviewed 2026 test-area accuracy and historical inventory agreement")
 
     def paragraph(text, y, style="body", x=42, width=528):
@@ -71,6 +73,7 @@ def build_pdf(destination):
         canvas.setFont("Helvetica", 7.5)
         canvas.drawString(42, 28, "Public summary | updated November 14, 2026")
         canvas.drawRightString(570, 28, f"{page} / 2")
+        canvas.drawString(42, 17, "© 2026 Esad Kopru, CC BY 4.0, github.com/efkopru/nearmap-building-footprints")
 
     def table(headers, values, widths, y):
         t = Table([headers] + values, colWidths=widths, hAlign="LEFT")

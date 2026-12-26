@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Run the downloaded Esri Building Footprint Extraction USA package in ArcGIS Pro.
 
 This file runs in ArcGIS Pro's own Python, so it imports only the standard library

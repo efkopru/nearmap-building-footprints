@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Rebuild the Lewisville report from public aggregates and its existing screenshots.
 
     python scripts/build_lewisville_report.py
@@ -26,6 +28,8 @@ RESULTS = ROOT / "results/lewisville"
 REPO = "https://github.com/efkopru/nearmap-building-footprints/blob/main/"
 DEFAULT_PDF = RESULTS / "Lewisville_building_footprint_comparison.pdf"
 CREDIT = "Imagery: Nearmap, May 2026"
+AUTHOR = "Esad Kopru"
+TITLE = "Lewisville building footprint comparison"
 BROWSERS = [
     "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
     "C:/Program Files/Microsoft/Edge/Application/msedge.exe",
@@ -220,7 +224,9 @@ def build_html():
     li { margin:9px 0; }
     @media print {
       @page { size: Letter; margin: 0.5in 0.5in 0.6in;
-        @bottom-center { content: "Lewisville building footprints · SAM 3 and Esri · page " counter(page) " of " counter(pages);
+        @bottom-center { content: "Lewisville building footprints · SAM 3 and Esri · page " counter(page) " of " counter(pages)
+          "\\A © 2026 Esad Kopru, CC BY 4.0, except the imagery (Nearmap) · github.com/efkopru/nearmap-building-footprints";
+          white-space: pre; text-align: center;
           font: 9pt "Public Sans", "Segoe UI", sans-serif; color: #6f7a7c; } }
       html { zoom: 0.78; }
       .page { max-width: none; }
@@ -286,6 +292,7 @@ def preserve_screenshots(source, rendered, destination):
         # the indirect reference can leave an unresolved ICC object on rebuilds.
         objects[key] = image.indirect_reference.get_object().clone(writer).indirect_reference
     writer.compress_identical_objects()
+    writer.add_metadata({"/Author": AUTHOR, "/Title": TITLE})
     with destination.open("wb") as stream:
         writer.write(stream)
     checked = PdfReader(destination)

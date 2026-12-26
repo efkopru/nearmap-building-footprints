@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Run Esri's building model over a whole city in overlapping, resumable chunks.
 
 plan writes one small VRT per chunk of the tiled source raster: a core that no other

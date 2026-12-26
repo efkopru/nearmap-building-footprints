@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or copy any part of this project, credit it with this reference. CREDITS.md has the rules."
+title: "Building Footprints from Aerial Imagery"
+type: software
+abstract: >-
+  A command-line tool that runs Meta's SAM 3 and Esri's Mask R-CNN building model on the same aerial
+  imagery, cleans their outlines with the same rules and scores them against the same reference
+  outlines, with results for Lewisville, Texas.
+authors:
+  - family-names: "Kopru"
+    given-names: "Esad"
+    website: "https://www.ekopru.com/"
+version: "0.1.0"
+date-released: 2026-11-26
+url: "https://github.com/efkopru/nearmap-building-footprints"
+repository-code: "https://github.com/efkopru/nearmap-building-footprints"
+# The code. Documents and figures are under CC BY 4.0.
+license: MIT

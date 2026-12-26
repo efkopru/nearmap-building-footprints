@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Exercise the shipped accuracy recipe with synthetic, cross-threshold objects."""
 import csv
 import json

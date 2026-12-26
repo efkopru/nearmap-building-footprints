@@ -1,4 +1,6 @@
 # @package _global_
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 # Adapter for facebookresearch/sam3 2345a4ad109ac29c569da749c91d84f10dc08c40.
 # Copy into that checkout's sam3/train/configs/buildings.yaml.
 # Uses an existing local checkpoint; no model download is requested by this config.

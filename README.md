@@ -1,5 +1,7 @@
 # Building footprints from aerial imagery
 
+By [Esad Kopru](https://www.ekopru.com/). If you copy or use any part of this project, [credit it](#credit-and-reuse).
+
 [![CPU tests](https://github.com/efkopru/nearmap-building-footprints/actions/workflows/cpu-tests.yml/badge.svg)](https://github.com/efkopru/nearmap-building-footprints/actions/workflows/cpu-tests.yml)
 ![Python 3.12 | 3.13 | 3.14](https://img.shields.io/badge/Python-3.12%20%7C%203.13%20%7C%203.14-3776AB?logo=python&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/efkopru/nearmap-building-footprints/blob/main/LICENSE)
@@ -51,6 +53,17 @@ The demo's "predictions" are copies of its reference outlines, so the perfect sc
 
 One task is open: [fine-tuning SAM 3 so that it finds small buildings](https://github.com/efkopru/nearmap-building-footprints/issues/4), with no result yet. [DETAILS.md](DETAILS.md) has the full write-up, including Linux setup, and the [PDF report](https://github.com/efkopru/nearmap-building-footprints/blob/main/results/lewisville/Lewisville_building_footprint_comparison.pdf) shows both models on the imagery.
 
-## License
+## Credit and reuse
 
-The code is MIT licensed. Source rasters, label datasets, model weights and vector outputs stay local; the PDF contains credited Nearmap imagery screenshots. The tool never downloads imagery or calls paid APIs. This is an independent project, not affiliated with or endorsed by Nearmap, Meta, Esri or the SamGeo project.
+Copyright (c) 2026 Esad Kopru. You may copy, share and build on this project, and you must give credit when you do:
+
+- **Code** is under the [MIT license](LICENSE): every copy keeps its text and the line "Copyright (c) 2026 Esad Kopru".
+- **Documents, charts and score tables** are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): name Esad Kopru, link to this project and to the license, and say what you changed.
+
+The reference to use:
+
+> Kopru, Esad (2026). *Building Footprints from Aerial Imagery*. https://github.com/efkopru/nearmap-building-footprints. Licensed CC BY 4.0.
+
+[CREDITS.md](CREDITS.md) has the credit line for a single figure and names the work by others.
+
+The Nearmap imagery in the PDF report is not covered by either license. Source rasters, label datasets, model weights and vector outputs stay local; the PDF contains credited Nearmap imagery screenshots. The tool never downloads imagery or calls paid APIs. This is an independent project, not affiliated with or endorsed by Nearmap, Meta, Esri or the SamGeo project.

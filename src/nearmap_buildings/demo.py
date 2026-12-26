@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Create synthetic geospatial fixtures. These are not Nearmap imagery or accuracy evidence."""
 import argparse
 from pathlib import Path

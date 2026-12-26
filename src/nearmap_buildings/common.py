@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Small file/provenance helpers shared by CPU preparation and inference."""
 import hashlib
 import importlib.metadata

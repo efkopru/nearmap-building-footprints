@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Match two methods' outlines to each other, without reference labels.
 
 Uses the same one-to-one matching as nbf evaluate. Pass each method's evaluation

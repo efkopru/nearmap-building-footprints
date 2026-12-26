@@ -1,5 +1,7 @@
 # Notebooks
 
+By [Esad Kopru](https://www.ekopru.com/). © 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): if you copy or use any part of this document, [credit it](../CREDITS.md).
+
 Four walkthroughs of how SAM 3 and Esri's model are run and scored, from raw imagery to a frozen, once-scored result. Each notebook runs on the synthetic demo data from `nbf demo`, so none of them needs licensed imagery, and none contains any. Where the real Lewisville run used different values, the notebook gives them.
 
 | Notebook | What it covers | Environment it was executed in |

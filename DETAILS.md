@@ -1,5 +1,7 @@
 # Building footprints from aerial imagery: full details
 
+By [Esad Kopru](https://www.ekopru.com/). © 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): if you copy or use any part of this document, [credit it](CREDITS.md).
+
 This file keeps the project's complete write-up; [README.md](README.md) has the short summary.
 
 
@@ -115,6 +117,17 @@ Tested on Windows and Linux with Python 3.12 to 3.14. The [methodology](https://
 
 Your imagery and results go in `data/` and `outputs/`, which git ignores.
 
-## License
+## Credit and reuse
 
-The code is MIT licensed. Source rasters, label datasets, model weights and vector outputs stay local; the PDF contains credited Nearmap imagery screenshots. The tool never downloads imagery or calls paid APIs. This is an independent project, not affiliated with or endorsed by Nearmap, Meta, Esri or the SamGeo project.
+Copyright (c) 2026 Esad Kopru. You may copy, share and build on this project, and you must give credit when you do:
+
+- **Code** is under the [MIT license](LICENSE): every copy keeps its text and the line "Copyright (c) 2026 Esad Kopru".
+- **Documents, charts and score tables** are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): name Esad Kopru, link to this project and to the license, and say what you changed.
+
+The reference to use:
+
+> Kopru, Esad (2026). *Building Footprints from Aerial Imagery*. https://github.com/efkopru/nearmap-building-footprints. Licensed CC BY 4.0.
+
+[CREDITS.md](CREDITS.md) has the credit line for a single figure and names the work by others.
+
+The Nearmap imagery in the PDF report is not covered by either license. Source rasters, label datasets, model weights and vector outputs stay local; the PDF contains credited Nearmap imagery screenshots. The tool never downloads imagery or calls paid APIs. This is an independent project, not affiliated with or endorsed by Nearmap, Meta, Esri or the SamGeo project.

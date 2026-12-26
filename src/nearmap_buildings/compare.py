@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Compare evaluation JSON reports only when the holdout and settings match.
 
 --per-building also maps every evaluated reference building with the methods
