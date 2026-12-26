@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """SAM 3 tile inference. Without --execute this validates the plan and downloads nothing."""
 import argparse
 import hashlib

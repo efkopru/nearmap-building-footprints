@@ -1,5 +1,7 @@
 # Usage guide
 
+By [Esad Kopru](https://www.ekopru.com/). © 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): if you copy or use any part of this document, [credit it](../CREDITS.md).
+
 Every command in this guide works on local files. Nothing downloads imagery, calls a paid API or fetches model weights for you. Commands that run a model (`nbf infer`, `nbf train launch` and the Esri runner) only print a plan until you add `--execute`. Every output path must be new: commands refuse to overwrite earlier results.
 
 Start small. Run the demo first, then a few tiles of real imagery, before a whole city. The [methodology](METHODOLOGY.md) explains why each step works the way it does.

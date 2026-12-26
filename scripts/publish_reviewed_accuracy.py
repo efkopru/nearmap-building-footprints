@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Publish aggregate results from the completed Lewisville reviewed test run.
 
 Run from the repository root. This reads existing evidence only; it never runs

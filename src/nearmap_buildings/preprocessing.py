@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Inspect and window a local GeoTIFF/VRT without changing its pixel resolution."""
 import argparse
 import json

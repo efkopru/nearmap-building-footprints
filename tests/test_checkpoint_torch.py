@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Checkpoint export and loading with real PyTorch, not a stand-in.
 
 Skipped where Torch is not installed; CI runs this file in a CPU-only Torch job.

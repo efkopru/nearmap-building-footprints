@@ -1,6 +1,8 @@
 ---
 title: "Building footprints from aerial imagery: SAM 3 and Esri"
 slug: nearmap-building-footprints
+author: Esad Kopru
+license: "CC BY 4.0: credit Esad Kopru, see CREDITS.md"
 updated: 2026-11-14
 status: "Reviewed baseline complete; fine-tuning prepared"
 category: Geospatial machine learning

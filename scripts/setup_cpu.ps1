@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 # Usage: .\scripts\setup_cpu.ps1 [-Python C:\Python314\python.exe]
 # Without -Python, the py launcher's Python 3.12, 3.13 or 3.14 is used, in that order.
 param([string]$Python)

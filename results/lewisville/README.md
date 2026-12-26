@@ -1,5 +1,7 @@
 # Lewisville, Texas: results
 
+By [Esad Kopru](https://www.ekopru.com/). © 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): if you copy or use any part of this document, [credit it](../../CREDITS.md).
+
 SAM 3 and Esri's Mask R-CNN building model on Nearmap's May 2026 imagery of Lewisville, Texas (10.16 cm per pixel). **Reviewed accuracy is reported for one held-out test square.** The earlier city-wide, test-area and Old Town inventory comparisons are retained below as historical agreement results. The [PDF report](Lewisville_building_footprint_comparison.pdf) includes the reviewed results and eight existing screenshots of both models on the imagery (imagery: Nearmap, May 2026).
 
 **Status:** the reference review and the frozen accuracy evaluation were completed on October 15, 2026. What is still open is listed under [Next steps](#next-steps).
@@ -178,5 +180,7 @@ python scripts/build_lewisville_report.py
 ```
 
 The PDF builder requires Edge or Chrome and the report packages: `python -m pip install -e ".[report]"`. Public aggregates are enough to rebuild the presentation artifacts, but not to reproduce geometric accuracy scoring without the private inputs. The completed evaluation receipt, predictions and reviewed labels must remain unchanged.
+
+**Credit:** the tables and the documents that were fixed with these results carry no credit of their own; when you copy one, use the reference in [CREDITS.md](../../CREDITS.md).
 
 **Files:** [reviewed test scores and provenance](reviewed_2026/README.md), [historical reference provenance](reference_provenance.json), [citywide_scores.csv](citywide_scores.csv), [citywide_by_size.csv](citywide_by_size.csv), [test_area_scores.csv](test_area_scores.csv), [old_town_scores.csv](old_town_scores.csv), [old_town_by_size.csv](old_town_by_size.csv), [tuning_final.csv](tuning_final.csv), the [tuning protocol](tuning_protocol.md) and the [PDF builder](../../scripts/build_lewisville_report.py). The October 2026 revision adds reviewed test results while retaining historical values and screenshots; no new model inference was run.

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Bookkeeping for the Lewisville fine-tuning protocol: freeze the reviewed labels, choose
 settings on the validation squares, and score the test squares once, with ranges.
 

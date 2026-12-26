@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Conservative CPU polygon cleanup. Original input files are never modified.
 
 Deduplication keeps one of each set of overlapping instances: by default a complete

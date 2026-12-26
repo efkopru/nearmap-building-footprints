@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Audit the local Lewisville reference and historical scores without publishing data.
 
 Run in the project's CPU environment from the repository root:

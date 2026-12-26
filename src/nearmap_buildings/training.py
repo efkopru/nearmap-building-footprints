@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Prepare spatially separated instance labels and launch an external SAM 3 checkout."""
 
 from __future__ import annotations

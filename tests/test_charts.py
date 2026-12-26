@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """The committed charts are exactly what scripts/make_charts.py draws from the result CSVs."""
 import importlib.util
 from pathlib import Path

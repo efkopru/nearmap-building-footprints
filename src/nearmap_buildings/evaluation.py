@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Evaluate predictions against independently annotated, completely labeled AOIs.
 
 No pseudo-labels are accepted as validation evidence. Source geometries must be

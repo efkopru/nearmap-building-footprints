@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="496" viewBox="0 0 840 496" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-<rect x="0.5" y="0.5" width="839" height="495" rx="12" fill="#1a1a19" stroke="#2c2c2a"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="518" viewBox="0 0 840 518" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<metadata>© 2026 Esad Kopru, CC BY 4.0, github.com/efkopru/nearmap-building-footprints. Reuse must credit Esad Kopru: https://github.com/efkopru/nearmap-building-footprints/blob/main/CREDITS.md</metadata>
+<rect x="0.5" y="0.5" width="839" height="517" rx="12" fill="#1a1a19" stroke="#2c2c2a"/>
 <text x="32" y="44" font-size="21" font-weight="700" text-anchor="start" fill="#ffffff">Both models find 9 in 10 large buildings, but few small ones</text>
 <text x="32" y="70" font-size="14" font-weight="400" text-anchor="start" fill="#c3c2b7">Recall by area: the share of 38,882 evaluated inventory outlines each model found</text>
 <rect x="32" y="91" width="14" height="14" rx="3" fill="#e66767"/>
@@ -38,4 +39,5 @@
 <text x="322.933" y="392" font-size="13" font-weight="600" text-anchor="start" fill="#ffffff">3%</text>
 <text x="32" y="468" font-size="12" font-weight="400" text-anchor="start" fill="#898781">Primarily 2015 or earlier; 33 source features undated. Agreement, not reviewed 2026 accuracy.</text>
 <text x="32" y="485" font-size="12" font-weight="400" text-anchor="start" fill="#898781">Esri Mask R-CNN: the city's run of Esri's Building Footprint Extraction – USA model.</text>
+<text x="32" y="500" font-size="12" font-weight="400" text-anchor="start" fill="#c3c2b7">© 2026 Esad Kopru, CC BY 4.0, github.com/efkopru/nearmap-building-footprints</text>
 </svg>

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Esad Kopru (https://github.com/efkopru/nearmap-building-footprints). Copies must keep this notice.
+# SPDX-License-Identifier: MIT
 """Draw the diagram and charts used in DETAILS.md and the Lewisville results page.
 
 Needs only Python 3.12 or later. From the repository root:
@@ -5,7 +7,8 @@ Needs only Python 3.12 or later. From the repository root:
     python scripts/make_charts.py
 
 The numbers come from the CSV files in results/lewisville. Each figure is written to
-docs/images twice: NAME.svg for light pages and NAME-dark.svg for dark ones.
+docs/images twice: NAME.svg for light pages and NAME-dark.svg for dark ones. The credit stands in a
+strip of its own below each figure and in its metadata, so that a copy names its author.
 """
 
 import argparse
@@ -15,6 +18,7 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results" / "lewisville"
+CREDIT = "© 2026 Esad Kopru, CC BY 4.0, github.com/efkopru/nearmap-building-footprints"
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 
 # Esri's Mask R-CNN is red, SAM 3 blue and "found by both" violet in every chart. The local raw
@@ -83,10 +87,14 @@ class Svg:
             x += 22 + 8.2 * len(name) + 28
 
     def save(self, path):
+        self.text(32, self.height + 4, CREDIT, 12, self.t["ink2"])
+        self.height += 22
         body = "\n".join(self.parts)
         path.write_text(
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.width}" height="{self.height}" '
             f'viewBox="0 0 {self.width} {self.height}" font-family="{FONT}">\n'
+            f'<metadata>{CREDIT}. Reuse must credit Esad Kopru: '
+            'https://github.com/efkopru/nearmap-building-footprints/blob/main/CREDITS.md</metadata>\n'
             f'<rect x="0.5" y="0.5" width="{self.width - 1}" height="{self.height - 1}" rx="12" '
             f'fill="{self.t["surface"]}" stroke="{self.t["border"]}"/>\n{body}\n</svg>\n',
             encoding="utf-8", newline="\n")
